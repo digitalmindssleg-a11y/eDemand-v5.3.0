@@ -1,0 +1,74 @@
+
+# large files
+eDemand Panels v5.3.0/Code 5.3.0 - Upload this to the server.zip
+
+# added by GitHub Manager
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
+.idea/
+.vs/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.jks
+*.keystore
+/eDemand Apps v5.3.0/eDemand Customer/changed-files-v5.2.0-to-v5.3.0/build/
+/eDemand Apps v5.3.0/eDemand Customer/changed-files-v5.2.0-to-v5.3.0/.dart_tool/
+/eDemand Apps v5.3.0/eDemand Customer/changed-files-v5.2.0-to-v5.3.0/.flutter-plugins
+/eDemand Apps v5.3.0/eDemand Customer/changed-files-v5.2.0-to-v5.3.0/.flutter-plugins-dependencies
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/build/
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/.dart_tool/
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/.flutter-plugins
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/.flutter-plugins-dependencies
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/android/build/
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/android/.gradle/
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/android/local.properties
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/android/*.apk
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/android/*.aab
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/android/app/build/
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/android/app/.gradle/
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/android/app/local.properties
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/android/app/*.apk
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/android/app/*.aab
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/ios/Flutter/ephemeral/.venv/
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/ios/Flutter/ephemeral/venv/
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/tool/.venv/
+/eDemand Apps v5.3.0/eDemand Customer/eDemand/tool/venv/
+/eDemand Apps v5.3.0/eDemand Provider/changed-files-v5.2.0-to-v5.3.0/build/
+/eDemand Apps v5.3.0/eDemand Provider/changed-files-v5.2.0-to-v5.3.0/.dart_tool/
+/eDemand Apps v5.3.0/eDemand Provider/changed-files-v5.2.0-to-v5.3.0/.flutter-plugins
+/eDemand Apps v5.3.0/eDemand Provider/changed-files-v5.2.0-to-v5.3.0/.flutter-plugins-dependencies
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/build/
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/.dart_tool/
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/.flutter-plugins
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/.flutter-plugins-dependencies
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/android/build/
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/android/.gradle/
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/android/local.properties
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/android/*.apk
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/android/*.aab
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/android/app/build/
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/android/app/.gradle/
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/android/app/local.properties
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/android/app/*.apk
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/android/app/*.aab
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/ios/Flutter/ephemeral/.venv/
+/eDemand Apps v5.3.0/eDemand Provider/eDemand-Provider/ios/Flutter/ephemeral/venv/
+/eDemand Web v5.3.0/dist/
+/eDemand Web v5.3.0/build/
+/eDemand Web v5.3.0/coverage/
+/eDemand Web v5.3.0/.next/
+/eDemand Web v5.3.0/.nuxt/
+/eDemand Web v5.3.0/.cache/
+/eDemand Web v5.3.0/.turbo/
+/eDemand Web v5.3.0/out/

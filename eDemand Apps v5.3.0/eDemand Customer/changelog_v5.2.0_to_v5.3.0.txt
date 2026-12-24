@@ -1,0 +1,96 @@
+M       android/app/src/main/AndroidManifest.xml
+M       android/settings.gradle
+A       assets/images/image_a.jpg
+D       assets/images/image_a.png
+A       assets/images/image_b.jpg
+D       assets/images/image_b.png
+A       assets/images/image_c.jpg
+D       assets/images/image_c.png
+M       assets/languages/en.json
+M       ios/Runner.xcodeproj/project.pbxproj
+M       lib/app/app.dart
+M       lib/app/appAssets.dart
+M       lib/app/generalImports.dart
+M       lib/cubits/authentication/changePasswordCubit.dart
+M       lib/cubits/authentication/logoutCubit.dart
+M       lib/cubits/checkProviderAvailabilityCubit.dart
+M       lib/data/model/chat/chatUser.dart
+M       lib/data/model/myRequest/myRequestListModel.dart
+M       lib/data/model/sectionModel.dart
+A       lib/data/model/serviceFilterModel.dart
+M       lib/data/repository/authenticationRepository.dart
+M       lib/data/repository/providerRepository.dart
+M       lib/ui/screens/auth/OTPVerificationScreen.dart
+M       lib/ui/screens/auth/loginScreen.dart
+M       lib/ui/screens/auth/registerScreen.dart
+A       lib/ui/screens/auth/widgets/authTermsFooter.dart
+M       lib/ui/screens/auth/widgets/socialAuthButtons.dart
+M       lib/ui/screens/bookingsDetails/bookingDetailsScreen.dart
+M       lib/ui/screens/bookingsDetails/bookingsList.dart
+A       lib/ui/screens/bookingsDetails/widgets/bookingAdditionalPaymentSheet.dart
+A       lib/ui/screens/bookingsDetails/widgets/bookingCustomJobRatingCard.dart
+M       lib/ui/screens/bookingsDetails/widgets/bookingServicesCard.dart
+M       lib/ui/screens/bookingsDetails/widgets/notesWidget.dart
+M       lib/ui/screens/bookingsDetails/widgets/priceBreakdownCard.dart
+A       lib/ui/screens/bookingsDetails/widgets/ratingPromptRow.dart
+M       lib/ui/screens/chat/chatMessagesScreen.dart
+A       lib/ui/screens/chat/widgets/chatActionSheets.dart
+A       lib/ui/screens/chat/widgets/chatBookingHeader.dart
+A       lib/ui/screens/chat/widgets/chatBottomBar.dart
+A       lib/ui/screens/chat/widgets/chatMessagesList.dart
+A       lib/ui/screens/chat/widgets/chatMessagesMenu.dart
+D       lib/ui/screens/chat/widgets/commonImageView.dart
+M       lib/ui/screens/chat/widgets/imagesFullScreen.dart
+R100    lib/ui/screens/chat/widgets/messageItemComponents.dart  lib/ui/screens/chat/widgets/linkPreview.dart
+D       lib/ui/screens/chat/widgets/messageSendingWidget.dart
+M       lib/ui/screens/checkout/checkoutScreen.dart
+A       lib/ui/screens/checkout/services/checkoutPaymentGateway.dart
+D       lib/ui/screens/checkout/widgets/addressBottomSheet.dart
+D       lib/ui/screens/checkout/widgets/addressSelector.dart
+D       lib/ui/screens/checkout/widgets/chargesTile.dart
+A       lib/ui/screens/checkout/widgets/checkoutAppBar.dart
+R070    lib/ui/screens/checkout/widgets/serviceUnavailableBanner.dart   lib/ui/screens/checkout/widgets/checkoutBanners.dart
+M       lib/ui/screens/checkout/widgets/checkoutBillDetailsCard.dart
+A       lib/ui/screens/checkout/widgets/checkoutBillSection.dart
+A       lib/ui/screens/checkout/widgets/checkoutBottomSheets.dart
+A       lib/ui/screens/checkout/widgets/checkoutInstructionWidgets.dart
+A       lib/ui/screens/checkout/widgets/checkoutPayBar.dart
+A       lib/ui/screens/checkout/widgets/checkoutPaymentMethodPill.dart
+A       lib/ui/screens/checkout/widgets/checkoutPromoSection.dart
+A       lib/ui/screens/checkout/widgets/checkoutServiceLocationSection.dart
+D       lib/ui/screens/checkout/widgets/customContainerOptionsWidget.dart
+D       lib/ui/screens/checkout/widgets/generalCardContainer.dart
+D       lib/ui/screens/checkout/widgets/providerDistanceBanner.dart
+D       lib/ui/screens/checkout/widgets/providerInstructionBottomSheet.dart
+D       lib/ui/screens/checkout/widgets/providerLocationBottomSheet.dart
+D       lib/ui/screens/checkout/widgets/taxBreakdownRows.dart
+M       lib/ui/screens/homeScreen/widgets/homeSections.dart
+M       lib/ui/screens/myRequest/myRequestDetailsScreen.dart
+M       lib/ui/screens/myRequest/requestServiceForm.dart
+R096    lib/ui/screens/myRequest/widgets/myRequestCard.dart     lib/ui/screens/myRequest/widgets/myRequestCardContainer.dart
+M       lib/ui/screens/myRequest/widgets/myRequestDetails/myRequestBidTab.dart
+M       lib/ui/screens/myRequest/widgets/myRequestDetails/myRequestSummaryCard.dart
+R100    lib/ui/screens/myRequest/widgets/sortByBottomSheet.dart lib/ui/screens/myRequest/widgets/myRequestDetails/sortByBottomSheet.dart
+A       lib/ui/screens/myRequest/widgets/requestAttachment.dart
+A       lib/ui/screens/myRequest/widgets/requestAttachmentPreview.dart
+A       lib/ui/screens/myRequest/widgets/requestAttachmentsCard.dart
+A       lib/ui/screens/myRequest/widgets/requestFormCard.dart
+M       lib/ui/screens/providerDetails/providerDetailsScreen.dart
+M       lib/ui/screens/providerDetails/providerServiceDetailsScreen.dart
+M       lib/ui/screens/providerDetails/reviewScreen.dart
+M       lib/ui/screens/providerDetails/widgets/addToCartContainer.dart
+R100    lib/ui/screens/providerDetails/widgets/aboutProviderContainer.dart      lib/ui/screens/providerDetails/widgets/providerDetails/aboutProviderContainer.dart
+A       lib/ui/screens/providerDetails/widgets/providerDetails/providerDetailsAppBar.dart
+A       lib/ui/screens/providerDetails/widgets/providerDetails/providerMenu.dart
+M       lib/ui/screens/providerDetails/widgets/providerDetails/providerProfileCard.dart
+A       lib/ui/screens/providerDetails/widgets/providerDetails/providerQuickFilterRow.dart
+M       lib/ui/screens/providerDetails/widgets/services/filterBottomSheet.dart
+M       lib/ui/screens/splashScreen.dart
+R100    lib/ui/screens/checkout/widgets/addressCard.dart        lib/ui/widgets/addressCard.dart
+R100    lib/ui/screens/checkout/widgets/customRadioOptionsWidget.dart   lib/ui/widgets/customRadioOptionsWidget.dart
+R098    lib/ui/screens/checkout/widgets/expandableChargeRow.dart        lib/ui/widgets/expandableChargeRow.dart
+M       lib/utils/api/apiClient.dart
+M       lib/utils/api/apiParam.dart
+A       lib/utils/appVersionUtils.dart
+M       lib/utils/constant.dart
+M       pubspec.yaml
